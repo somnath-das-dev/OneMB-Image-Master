@@ -1,5 +1,4 @@
-# OneMB-Image-Master
-"A high-precision image compression tool that ensures your files never exceed your target limit—down to the last kilobyte. Built for developers and researchers who need exact file sizes for system uploads."
+
 # 🚀 OneMB Image Master: The Precision System
 > **"যখন সিস্টেমের সীমাবদ্ধতা (1MB Limit) আপনার বাধা হয়ে দাঁড়ায়, তখনই নতুন লজিকের জন্ম হয়।"**
 
